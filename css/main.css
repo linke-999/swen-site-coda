@@ -5,8 +5,10 @@
     --fond: #F4F4F6;
     --gris: #666666;
     --rayon: 14px;
+    --font-bois: 'Fraunces', Georgia, serif;
 }
-footer{
+
+footer {
     background-color: #111111;
     color: #F4F4F6;
 }
@@ -15,8 +17,16 @@ body {
     background-color: #F4F4F6;
 }
 
+h1 , h2{
+    text-align: center;
+    font-family: var(--font-bois);
+  font-variation-settings: "SOFT" 50, "WONK" 1; /* touche organique subtile */
+  letter-spacing: -0.02em;
+}
+
 body>header {
-    position: sticky;
+    position: fixed;
+    /* fixed retire le header du flux, donc la section .premier_page (qui fait 100vh) remonte tout en haut de la page et passe derrière.*/
     top: 0;
     z-index: 10;
     display: flex;
@@ -26,9 +36,6 @@ body>header {
     gap: 12%;
     padding: 1%;
 
-    h1 {
-        font-size: medium;
-    }
 }
 
 
@@ -74,6 +81,7 @@ nav a:hover {
     vertical-align: center;
     display: flex;
     justify-content: center;
+    flex-direction: column;
 
     img {
         border-radius: 1111px;
@@ -83,8 +91,32 @@ nav a:hover {
     }
 }
 
-.article{
+.bouton_pagre1 {
+
     display: flex;
-    flex-direction: column;
-    
+    gap: 1vh;
+    padding: 5vh;
+}
+
+.article {
+    align-items: center;
+    display: flex;
+    min-height: 80vh;
+    justify-content: center;
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+
+    margin-left: 20vh;
+    margin-right: 20vh;
+    gap: 1%;
+}
+.article > img{
+    border-radius: 30px;
+}
+
+.texte_titre {
+    box-sizing: border-box;
+    margin-left: 5vh;
+    text-align: left;
 }
