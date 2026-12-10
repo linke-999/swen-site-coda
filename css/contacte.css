@@ -1,0 +1,104 @@
+:root {
+    --noir: #111111;
+    --violet: #4B00EB;
+    --jaune: #DDF849;
+    --fond: #F4F4F6;
+    --gris: #666666;
+    --rayon: 14px;
+    --font-bois: 'Fraunces', Georgia, serif;
+}
+
+footer {
+    background-color: #111111;
+    color: #F4F4F6;
+}
+
+body {
+    background-color: #F4F4F6;
+}
+
+h1 , h2{
+    font-family: var(--font-bois);
+  font-variation-settings: "SOFT" 50, "WONK" 1; /* touche organique subtile */
+  letter-spacing: -0.02em;
+}
+
+body>header {
+    position: fixed;
+    /* fixed retire le header du flux, donc la section .premier_page (qui fait 100vh) remonte tout en haut de la page et passe derrière.*/
+    top: 0;
+    z-index: 10;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12%;
+    padding: 1%;
+
+}
+
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    display: block;
+    padding: 6px 14px;
+    border-radius: 999px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+body>header>nav {
+    background-color: black;
+    border-radius: 100px;
+
+}
+
+nav a:hover {
+    background: var(--jaune);
+    color: var(--noir);
+    transition: color 0.5;
+}
+
+footer{
+    background-color: #110f0f;
+    text-align: center;
+}
+
+footer button{
+    background-color: #ffffff;
+}
+
+footer img{
+    max-width: 5vh;
+    background-color: #ffffff;
+}
+
+.banierre{
+    width: 100%;
+}
+
+.cartes{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.carte{
+    margin: 10px;
+    text-align: center;
+    border-radius: 16px;
+    background-color: #e6e3e3;
+}
+
+.maps{
+    
+}
+

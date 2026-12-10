@@ -143,3 +143,18 @@ nav a:hover {
 .article2 img{
     border-radius: 30px;
 }
+
+footer{
+    background-color: #110f0f;
+    text-align: center;
+    
+}
+
+footer button{
+    background-color: #ffffff;
+}
+
+footer img{
+    max-width: 5vh;
+    background-color: #ffffff;
+}
