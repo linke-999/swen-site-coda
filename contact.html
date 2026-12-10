@@ -15,7 +15,10 @@
     <link rel="shortcut icon" href="/img/favicon/favicon.ico" />
     <link rel="apple-touch-icon" sizes="180x180" href="/img/favicon/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="css/contacte.css">
 
 </head>
@@ -26,7 +29,7 @@
             <ul>
                 <li><a href="index.html">accueil</a></li>
                 <li><a href="contact.html">contact</a></li>
-                <li><a href="index.html">presentation</a></li>
+                <li><a href="prentation.html">presentation</a></li>
             </ul>
 
         </nav>
@@ -36,25 +39,27 @@
         <article>
             <img src="img/Gemini_Generated_Image_qgnucxqgnucxqgnu.jpeg" class="banierre">
         </article>
+        <h1>Besoin de nos service ?</h1>
         <section class="cartes">
-            <article class="carte">
+            <button type="button" class="carte" onclick="navigator.clipboard.writeText('mai.mail')">
                 <h2>adresse</h2>
                 <p>ici</p>
-            </article>
-            <article class="carte">
+            </button>
+            <button type="button" class="carte" onclick="navigator.clipboard.writeText('mail@mail.mail')">
                 <h2>numero</h2>
                 <p>06 06 06 06 06</p>
-            </article>
-            <article class="carte">
+            </button>
+            <button type="button" class="carte" onclick="navigator.clipboard.writeText('mail@mail.mail')">
                 <h2>mail</h2>
                 <p>mail@mail.mail</p>
-            </article>
+            </button>
         </section>
-        <div class="maps" style="width: 100%"><iframe width="100%" height="600" frameborder="0" scrolling="no"
-                marginheight="0" marginwidth="0" style="border:0" allowfullscreen
-                src="https://www.google.com/maps/embed/v1/place?key=AIzaSyBVizdQeh3udy11xDc5Ao2YStR2gLc-rfc&amp;q=164%20Rue%20d'Orl%C3%A9ans%2C%2045410%20Artenay&amp;maptype=roadmap&amp;zoom=15"><a
-                    href="https://www.gps.ie/" rel="nofollow">gps trackers</a></iframe></div>
-
+        <div class="maps" style="width: 80%; margin: 2rem auto;">
+            <iframe title="Carte : 164 Rue d'Orléans, 45410 Artenay"
+                src="https://www.google.com/maps/embed/v1/place?key=AIzaSyBVizdQeh3udy11xDc5Ao2YStR2gLc-rfc&q=164%20Rue%20d'Orl%C3%A9ans%2C%2045410%20Artenay&maptype=roadmap&zoom=15"
+                width="100%" height="600" style="border: 0; display: block;" loading="lazy" allowfullscreen>
+            </iframe>
+        </div>
     </main>
     <footer>
         <hr>
